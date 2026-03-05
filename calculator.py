@@ -15,7 +15,7 @@ elif operation == "-":
     print("result = ", a - b)
 
 elif operation == "*":
-    print("result = ", a * b)
+    print("resu- ", a * b)
 
 elif operation == "/":
     if b != 0:
